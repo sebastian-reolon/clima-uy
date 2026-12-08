@@ -298,7 +298,7 @@ date,station_id,station,km,variable,value,percentile,partial
 2026-12-05,ina_65,San Javier,363.5,discharge,2874.0,74.2,0
 2026-12-06,ina_65,San Javier,363.5,discharge,3035.0,76.0,0
 2026-12-07,ina_65,San Javier,363.5,discharge,2809.0,73.2,0
-2026-12-08,ina_65,San Javier,363.5,discharge,2938.0,74.7,1
+2026-12-08,ina_65,San Javier,363.5,discharge,3202.7,77.6,1
 2026-10-10,ina_66,Puerto Concepción,414.7,level,5.82,93.8,0
 2026-10-11,ina_66,Puerto Concepción,414.7,level,7.41,96.4,0
 2026-10-12,ina_66,Puerto Concepción,414.7,level,9.0,97.8,0
@@ -418,7 +418,7 @@ date,station_id,station,km,variable,value,percentile,partial
 2026-12-05,ina_67,Garruchos,424.6,discharge,3108.82,67.6,0
 2026-12-06,ina_67,Garruchos,424.6,discharge,2751.11,62.7,0
 2026-12-07,ina_67,Garruchos,424.6,discharge,2833.92,64.0,0
-2026-12-08,ina_67,Garruchos,424.6,discharge,3561.0,72.9,1
+2026-12-08,ina_67,Garruchos,424.6,discharge,2577.935,59.9,1
 2026-10-10,ina_68,Santo Tomé,479.9,discharge,10429.0,95.6,0
 2026-10-11,ina_68,Santo Tomé,479.9,discharge,11332.9,96.4,0
 2026-10-12,ina_68,Santo Tomé,479.9,discharge,12680.0,97.2,0
@@ -478,7 +478,7 @@ date,station_id,station,km,variable,value,percentile,partial
 2026-12-05,ina_68,Santo Tomé,479.9,discharge,4859.0,83.1,0
 2026-12-06,ina_68,Santo Tomé,479.9,discharge,4113.0,79.0,0
 2026-12-07,ina_68,Santo Tomé,479.9,discharge,3965.0,77.9,0
-2026-12-08,ina_68,Santo Tomé,479.9,discharge,3772.0,76.2,1
+2026-12-08,ina_68,Santo Tomé,479.9,discharge,3578.22,74.7,1
 2026-10-10,ina_69,Alvear,561.0,level,10.0,97.4,0
 2026-10-11,ina_69,Alvear,561.0,level,10.05,97.4,0
 2026-10-12,ina_69,Alvear,561.0,level,10.1,97.5,0
@@ -718,7 +718,7 @@ date,station_id,station,km,variable,value,percentile,partial
 2026-12-05,ina_72,Paso de los Libres,647.9,discharge,9011.0,86.7,0
 2026-12-06,ina_72,Paso de los Libres,647.9,discharge,7561.0,81.3,0
 2026-12-07,ina_72,Paso de los Libres,647.9,discharge,6497.0,76.0,0
-2026-12-08,ina_72,Paso de los Libres,647.9,discharge,5574.0,70.6,1
+2026-12-08,ina_72,Paso de los Libres,647.9,discharge,5440.145,69.7,1
 2026-10-10,ina_74,Monte Caseros,728.1,level,6.86,97.1,0
 2026-10-11,ina_74,Monte Caseros,728.1,level,6.98,97.2,0
 2026-10-12,ina_74,Monte Caseros,728.1,level,7.1,97.4,0
@@ -839,66 +839,66 @@ date,station_id,station,km,variable,value,percentile,partial
 2026-12-06,ina_75,Mocoretá,782.8,level,9.28,91.0,0
 2026-12-07,ina_75,Mocoretá,782.8,level,9.12,84.1,0
 2026-12-08,ina_75,Mocoretá,782.8,level,8.98,77.5,1
-2026-10-10,ina_77,Salto Grande Arriba,846.0,level,32.2,5.3,0
-2026-10-11,ina_77,Salto Grande Arriba,846.0,level,32.24,5.5,0
-2026-10-12,ina_77,Salto Grande Arriba,846.0,level,32.28,5.8,0
-2026-10-13,ina_77,Salto Grande Arriba,846.0,level,32.51,7.9,0
-2026-10-14,ina_77,Salto Grande Arriba,846.0,level,32.78,11.1,0
-2026-10-15,ina_77,Salto Grande Arriba,846.0,level,32.78,11.1,0
-2026-10-16,ina_77,Salto Grande Arriba,846.0,level,33.4,20.3,0
-2026-10-17,ina_77,Salto Grande Arriba,846.0,level,33.7,27.0,0
-2026-10-18,ina_77,Salto Grande Arriba,846.0,level,34.04,35.7,0
-2026-10-19,ina_77,Salto Grande Arriba,846.0,level,34.39,46.2,0
-2026-10-20,ina_77,Salto Grande Arriba,846.0,level,34.68,57.7,0
-2026-10-21,ina_77,Salto Grande Arriba,846.0,level,34.9,67.1,0
-2026-10-22,ina_77,Salto Grande Arriba,846.0,level,35.03,73.4,0
-2026-10-23,ina_77,Salto Grande Arriba,846.0,level,35.06,75.6,0
-2026-10-24,ina_77,Salto Grande Arriba,846.0,level,34.92,68.1,0
-2026-10-25,ina_77,Salto Grande Arriba,846.0,level,34.84,64.6,0
-2026-10-26,ina_77,Salto Grande Arriba,846.0,level,34.7,58.4,0
-2026-10-27,ina_77,Salto Grande Arriba,846.0,level,34.55,52.2,0
-2026-10-28,ina_77,Salto Grande Arriba,846.0,level,34.47,49.0,0
-2026-10-29,ina_77,Salto Grande Arriba,846.0,level,34.53,51.1,0
-2026-10-30,ina_77,Salto Grande Arriba,846.0,level,34.74,60.3,0
-2026-10-31,ina_77,Salto Grande Arriba,846.0,level,34.81,63.1,0
-2026-11-01,ina_77,Salto Grande Arriba,846.0,level,34.91,67.3,0
-2026-11-02,ina_77,Salto Grande Arriba,846.0,level,34.99,71.4,0
-2026-11-03,ina_77,Salto Grande Arriba,846.0,level,34.96,70.1,0
-2026-11-04,ina_77,Salto Grande Arriba,846.0,level,34.96,70.1,0
-2026-11-05,ina_77,Salto Grande Arriba,846.0,level,34.92,68.1,0
-2026-11-06,ina_77,Salto Grande Arriba,846.0,level,34.89,66.5,0
-2026-11-07,ina_77,Salto Grande Arriba,846.0,level,34.74,60.3,0
-2026-11-08,ina_77,Salto Grande Arriba,846.0,level,34.68,57.7,0
-2026-11-09,ina_77,Salto Grande Arriba,846.0,level,34.5,50.2,0
-2026-11-10,ina_77,Salto Grande Arriba,846.0,level,34.42,47.4,0
-2026-11-11,ina_77,Salto Grande Arriba,846.0,level,34.36,45.3,0
-2026-11-12,ina_77,Salto Grande Arriba,846.0,level,34.42,47.4,0
-2026-11-13,ina_77,Salto Grande Arriba,846.0,level,34.56,52.8,0
-2026-11-14,ina_77,Salto Grande Arriba,846.0,level,34.84,64.6,0
-2026-11-15,ina_77,Salto Grande Arriba,846.0,level,34.98,71.1,0
-2026-11-16,ina_77,Salto Grande Arriba,846.0,level,35.04,74.3,0
-2026-11-17,ina_77,Salto Grande Arriba,846.0,level,35.1,77.9,0
-2026-11-18,ina_77,Salto Grande Arriba,846.0,level,35.11,78.3,0
-2026-11-19,ina_77,Salto Grande Arriba,846.0,level,35.11,78.3,0
-2026-11-20,ina_77,Salto Grande Arriba,846.0,level,35.14,80.3,0
-2026-11-21,ina_77,Salto Grande Arriba,846.0,level,35.14,80.3,0
-2026-11-22,ina_77,Salto Grande Arriba,846.0,level,35.01,72.4,0
-2026-11-23,ina_77,Salto Grande Arriba,846.0,level,34.99,71.4,0
-2026-11-24,ina_77,Salto Grande Arriba,846.0,level,34.89,66.5,0
-2026-11-25,ina_77,Salto Grande Arriba,846.0,level,34.92,68.1,0
-2026-11-26,ina_77,Salto Grande Arriba,846.0,level,34.54,52.0,0
-2026-11-27,ina_77,Salto Grande Arriba,846.0,level,34.25,41.5,0
-2026-11-28,ina_77,Salto Grande Arriba,846.0,level,34.12,37.8,0
-2026-11-29,ina_77,Salto Grande Arriba,846.0,level,34.08,36.8,0
-2026-11-30,ina_77,Salto Grande Arriba,846.0,level,34.26,41.9,0
-2026-12-01,ina_77,Salto Grande Arriba,846.0,level,34.41,46.8,0
-2026-12-02,ina_77,Salto Grande Arriba,846.0,level,34.65,56.2,0
-2026-12-03,ina_77,Salto Grande Arriba,846.0,level,34.86,65.5,0
-2026-12-04,ina_77,Salto Grande Arriba,846.0,level,35.13,79.4,0
-2026-12-05,ina_77,Salto Grande Arriba,846.0,level,35.26,86.9,0
-2026-12-06,ina_77,Salto Grande Arriba,846.0,level,35.2,83.5,0
-2026-12-07,ina_77,Salto Grande Arriba,846.0,level,35.13,79.4,0
-2026-12-08,ina_77,Salto Grande Arriba,846.0,level,34.99,71.4,1
+2026-10-10,ina_77,Salto Grande Arriba,846.0,discharge,17966.0,96.7,0
+2026-10-11,ina_77,Salto Grande Arriba,846.0,discharge,18476.0,97.0,0
+2026-10-12,ina_77,Salto Grande Arriba,846.0,discharge,18593.0,97.1,0
+2026-10-13,ina_77,Salto Grande Arriba,846.0,discharge,18613.0,97.1,0
+2026-10-14,ina_77,Salto Grande Arriba,846.0,discharge,18328.0,97.0,0
+2026-10-15,ina_77,Salto Grande Arriba,846.0,discharge,18358.0,97.0,0
+2026-10-16,ina_77,Salto Grande Arriba,846.0,discharge,18235.0,96.9,0
+2026-10-17,ina_77,Salto Grande Arriba,846.0,discharge,18316.0,96.9,0
+2026-10-18,ina_77,Salto Grande Arriba,846.0,discharge,18362.0,97.0,0
+2026-10-19,ina_77,Salto Grande Arriba,846.0,discharge,18254.0,96.9,0
+2026-10-20,ina_77,Salto Grande Arriba,846.0,discharge,17962.0,96.7,0
+2026-10-21,ina_77,Salto Grande Arriba,846.0,discharge,17241.0,96.4,0
+2026-10-22,ina_77,Salto Grande Arriba,846.0,discharge,15999.0,95.7,0
+2026-10-23,ina_77,Salto Grande Arriba,846.0,discharge,15244.0,95.1,0
+2026-10-24,ina_77,Salto Grande Arriba,846.0,discharge,13233.0,92.9,0
+2026-10-25,ina_77,Salto Grande Arriba,846.0,discharge,12464.0,91.6,0
+2026-10-26,ina_77,Salto Grande Arriba,846.0,discharge,11638.0,90.0,0
+2026-10-27,ina_77,Salto Grande Arriba,846.0,discharge,11275.0,89.2,0
+2026-10-28,ina_77,Salto Grande Arriba,846.0,discharge,12139.0,91.0,0
+2026-10-29,ina_77,Salto Grande Arriba,846.0,discharge,13146.0,92.8,0
+2026-10-30,ina_77,Salto Grande Arriba,846.0,discharge,13737.0,93.6,0
+2026-10-31,ina_77,Salto Grande Arriba,846.0,discharge,14049.0,93.9,0
+2026-11-01,ina_77,Salto Grande Arriba,846.0,discharge,13956.0,93.8,0
+2026-11-02,ina_77,Salto Grande Arriba,846.0,discharge,13344.0,93.1,0
+2026-11-03,ina_77,Salto Grande Arriba,846.0,discharge,12176.0,91.1,0
+2026-11-04,ina_77,Salto Grande Arriba,846.0,discharge,10658.0,87.8,0
+2026-11-05,ina_77,Salto Grande Arriba,846.0,discharge,8999.0,82.0,0
+2026-11-06,ina_77,Salto Grande Arriba,846.0,discharge,7752.0,76.2,0
+2026-11-07,ina_77,Salto Grande Arriba,846.0,discharge,7383.0,74.3,0
+2026-11-08,ina_77,Salto Grande Arriba,846.0,discharge,7945.0,77.0,0
+2026-11-09,ina_77,Salto Grande Arriba,846.0,discharge,9167.0,82.6,0
+2026-11-10,ina_77,Salto Grande Arriba,846.0,discharge,10451.0,87.2,0
+2026-11-11,ina_77,Salto Grande Arriba,846.0,discharge,11603.0,89.9,0
+2026-11-12,ina_77,Salto Grande Arriba,846.0,discharge,12469.0,91.6,0
+2026-11-13,ina_77,Salto Grande Arriba,846.0,discharge,12955.0,92.5,0
+2026-11-14,ina_77,Salto Grande Arriba,846.0,discharge,13283.0,93.0,0
+2026-11-15,ina_77,Salto Grande Arriba,846.0,discharge,13144.0,92.8,0
+2026-11-16,ina_77,Salto Grande Arriba,846.0,discharge,12310.0,91.3,0
+2026-11-17,ina_77,Salto Grande Arriba,846.0,discharge,11553.0,89.8,0
+2026-11-18,ina_77,Salto Grande Arriba,846.0,discharge,10267.0,86.5,0
+2026-11-19,ina_77,Salto Grande Arriba,846.0,discharge,9007.0,82.0,0
+2026-11-20,ina_77,Salto Grande Arriba,846.0,discharge,7783.0,76.3,0
+2026-11-21,ina_77,Salto Grande Arriba,846.0,discharge,6808.0,71.4,0
+2026-11-22,ina_77,Salto Grande Arriba,846.0,discharge,6566.0,70.2,0
+2026-11-23,ina_77,Salto Grande Arriba,846.0,discharge,6889.0,71.8,0
+2026-11-24,ina_77,Salto Grande Arriba,846.0,discharge,6877.0,71.7,0
+2026-11-25,ina_77,Salto Grande Arriba,846.0,discharge,6747.0,71.1,0
+2026-11-26,ina_77,Salto Grande Arriba,846.0,discharge,6937.0,72.1,0
+2026-11-27,ina_77,Salto Grande Arriba,846.0,discharge,7908.0,76.8,0
+2026-11-28,ina_77,Salto Grande Arriba,846.0,discharge,9259.0,83.1,0
+2026-11-29,ina_77,Salto Grande Arriba,846.0,discharge,10299.0,86.6,0
+2026-11-30,ina_77,Salto Grande Arriba,846.0,discharge,11290.0,89.3,0
+2026-12-01,ina_77,Salto Grande Arriba,846.0,discharge,12013.0,90.9,0
+2026-12-02,ina_77,Salto Grande Arriba,846.0,discharge,12650.0,91.9,0
+2026-12-03,ina_77,Salto Grande Arriba,846.0,discharge,12661.0,91.9,0
+2026-12-04,ina_77,Salto Grande Arriba,846.0,discharge,12357.0,91.4,0
+2026-12-05,ina_77,Salto Grande Arriba,846.0,discharge,11361.0,89.4,0
+2026-12-06,ina_77,Salto Grande Arriba,846.0,discharge,9848.0,85.1,0
+2026-12-07,ina_77,Salto Grande Arriba,846.0,discharge,8135.0,78.0,0
+2026-12-08,ina_77,Salto Grande Arriba,846.0,discharge,6892.0,71.8,1
 2026-10-10,ina_79,Concordia,861.8,level,11.6,97.3,0
 2026-10-11,ina_79,Concordia,861.8,level,11.55,97.2,0
 2026-10-12,ina_79,Concordia,861.8,level,11.5,97.1,0

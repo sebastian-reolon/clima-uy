@@ -298,7 +298,7 @@ date,station_id,station,km,variable,value,percentile,partial
 2026-12-11,ina_65,San Javier,363.5,discharge,2313.0,65.6,0
 2026-12-12,ina_65,San Javier,363.5,discharge,2195.0,63.3,0
 2026-12-13,ina_65,San Javier,363.5,discharge,2109.0,61.3,0
-2026-12-14,ina_65,San Javier,363.5,discharge,5475.0,90.0,1
+2026-12-14,ina_65,San Javier,363.5,discharge,6640.2,93.0,1
 2026-10-16,ina_66,Puerto Concepción,414.7,level,8.2,97.1,0
 2026-10-17,ina_66,Puerto Concepción,414.7,level,6.9,95.6,0
 2026-10-18,ina_66,Puerto Concepción,414.7,level,6.9,95.6,0
@@ -418,7 +418,7 @@ date,station_id,station,km,variable,value,percentile,partial
 2026-12-11,ina_67,Garruchos,424.6,discharge,2039.84,49.2,0
 2026-12-12,ina_67,Garruchos,424.6,discharge,1970.03,47.5,0
 2026-12-13,ina_67,Garruchos,424.6,discharge,1847.1,44.6,0
-2026-12-14,ina_67,Garruchos,424.6,discharge,2149.36,51.6,1
+2026-12-14,ina_67,Garruchos,424.6,discharge,2905.375,64.9,1
 2026-10-16,ina_68,Santo Tomé,479.9,discharge,13299.0,97.5,0
 2026-10-17,ina_68,Santo Tomé,479.9,discharge,12592.0,97.1,0
 2026-10-18,ina_68,Santo Tomé,479.9,discharge,10884.0,96.0,0
@@ -478,7 +478,7 @@ date,station_id,station,km,variable,value,percentile,partial
 2026-12-11,ina_68,Santo Tomé,479.9,discharge,3180.0,70.2,0
 2026-12-12,ina_68,Santo Tomé,479.9,discharge,3054.0,68.2,0
 2026-12-13,ina_68,Santo Tomé,479.9,discharge,2996.0,67.3,0
-2026-12-14,ina_68,Santo Tomé,479.9,discharge,3096.0,68.8,1
+2026-12-14,ina_68,Santo Tomé,479.9,discharge,3209.375,70.6,1
 2026-10-16,ina_69,Alvear,561.0,level,10.54,98.1,0
 2026-10-17,ina_69,Alvear,561.0,level,10.44,97.9,0
 2026-10-18,ina_69,Alvear,561.0,level,10.26,97.6,0
@@ -718,7 +718,7 @@ date,station_id,station,km,variable,value,percentile,partial
 2026-12-11,ina_72,Paso de los Libres,647.9,discharge,4504.0,61.8,0
 2026-12-12,ina_72,Paso de los Libres,647.9,discharge,4178.0,58.6,0
 2026-12-13,ina_72,Paso de los Libres,647.9,discharge,4031.0,56.9,0
-2026-12-14,ina_72,Paso de los Libres,647.9,discharge,4308.0,59.8,1
+2026-12-14,ina_72,Paso de los Libres,647.9,discharge,4418.3,60.9,1
 2026-10-16,ina_74,Monte Caseros,728.1,level,7.1,97.4,0
 2026-10-17,ina_74,Monte Caseros,728.1,level,7.13,97.4,0
 2026-10-18,ina_74,Monte Caseros,728.1,level,7.13,97.4,0

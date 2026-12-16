@@ -418,7 +418,7 @@ date,station_id,station,km,variable,value,percentile,partial
 2026-12-13,ina_67,Garruchos,424.6,discharge,1847.1,44.6,0
 2026-12-14,ina_67,Garruchos,424.6,discharge,2905.375,64.8,0
 2026-12-15,ina_67,Garruchos,424.6,discharge,10017.7,94.7,0
-2026-12-16,ina_67,Garruchos,424.6,discharge,17857.0,99.0,1
+2026-12-16,ina_67,Garruchos,424.6,discharge,16768.0,98.8,1
 2026-10-18,ina_68,Santo Tomé,479.9,discharge,10884.0,95.9,0
 2026-10-19,ina_68,Santo Tomé,479.9,discharge,9160.0,94.1,0
 2026-10-20,ina_68,Santo Tomé,479.9,discharge,7230.0,90.8,0

@@ -1,4 +1,148 @@
 date,station_id,station,km,variable,value,percentile,partial
+2026-10-31,ana_72700000,Machadinho jusante,0.0,discharge,992.0692,72.3,0
+2026-11-01,ana_72700000,Machadinho jusante,0.0,discharge,941.2775,70.2,0
+2026-11-02,ana_72700000,Machadinho jusante,0.0,discharge,1071.5158,75.5,0
+2026-11-03,ana_72700000,Machadinho jusante,0.0,discharge,1847.9467,94.5,0
+2026-11-04,ana_72700000,Machadinho jusante,0.0,discharge,4718.3467,98.9,0
+2026-11-05,ana_72700000,Machadinho jusante,0.0,discharge,9823.9725,99.7,0
+2026-11-06,ana_72700000,Machadinho jusante,0.0,discharge,5742.2767,99.2,0
+2026-11-07,ana_72700000,Machadinho jusante,0.0,discharge,8327.2554,99.6,0
+2026-11-08,ana_72700000,Machadinho jusante,0.0,discharge,6800.7858,99.4,0
+2026-11-09,ana_72700000,Machadinho jusante,0.0,discharge,5494.7971,99.2,0
+2026-11-10,ana_72700000,Machadinho jusante,0.0,discharge,2877.7242,97.4,0
+2026-11-11,ana_72700000,Machadinho jusante,0.0,discharge,3119.8883,97.8,0
+2026-11-12,ana_72700000,Machadinho jusante,0.0,discharge,3317.3146,98.0,0
+2026-11-13,ana_72700000,Machadinho jusante,0.0,discharge,3285.8796,98.0,0
+2026-11-14,ana_72700000,Machadinho jusante,0.0,discharge,2555.1096,96.8,0
+2026-11-15,ana_72700000,Machadinho jusante,0.0,discharge,990.8808,72.1,0
+2026-11-16,ana_72700000,Machadinho jusante,0.0,discharge,1466.7463,91.9,0
+2026-11-17,ana_72700000,Machadinho jusante,0.0,discharge,1921.2633,94.9,0
+2026-11-18,ana_72700000,Machadinho jusante,0.0,discharge,2152.2238,95.8,0
+2026-11-19,ana_72700000,Machadinho jusante,0.0,discharge,1522.8421,92.2,0
+2026-11-20,ana_72700000,Machadinho jusante,0.0,discharge,1205.2387,81.9,0
+2026-11-21,ana_72700000,Machadinho jusante,0.0,discharge,3751.5692,98.4,0
+2026-11-22,ana_72700000,Machadinho jusante,0.0,discharge,3843.6592,98.5,0
+2026-11-23,ana_72700000,Machadinho jusante,0.0,discharge,4316.9183,98.8,0
+2026-11-24,ana_72700000,Machadinho jusante,0.0,discharge,4238.2721,98.7,0
+2026-11-25,ana_72700000,Machadinho jusante,0.0,discharge,5805.2304,99.2,0
+2026-11-26,ana_72700000,Machadinho jusante,0.0,discharge,3990.7192,98.5,0
+2026-11-27,ana_72700000,Machadinho jusante,0.0,discharge,3435.9067,98.1,0
+2026-11-28,ana_72700000,Machadinho jusante,0.0,discharge,2278.4862,96.3,0
+2026-11-29,ana_72700000,Machadinho jusante,0.0,discharge,1019.7779,73.3,0
+2026-11-30,ana_72700000,Machadinho jusante,0.0,discharge,1080.7917,75.8,0
+2026-12-01,ana_72700000,Machadinho jusante,0.0,discharge,1117.1325,77.2,0
+2026-12-02,ana_72700000,Machadinho jusante,0.0,discharge,1599.6729,92.8,0
+2026-12-03,ana_72700000,Machadinho jusante,0.0,discharge,2072.0108,95.6,0
+2026-12-04,ana_72700000,Machadinho jusante,0.0,discharge,1645.8729,93.2,0
+2026-12-05,ana_72700000,Machadinho jusante,0.0,discharge,1017.4083,73.3,0
+2026-12-06,ana_72700000,Machadinho jusante,0.0,discharge,985.975,72.1,0
+2026-12-07,ana_72700000,Machadinho jusante,0.0,discharge,1296.96,87.8,0
+2026-12-08,ana_72700000,Machadinho jusante,0.0,discharge,1292.31,87.4,0
+2026-12-09,ana_72700000,Machadinho jusante,0.0,discharge,1307.8783,88.1,0
+2026-12-10,ana_72700000,Machadinho jusante,0.0,discharge,1273.7283,86.4,0
+2026-12-11,ana_72700000,Machadinho jusante,0.0,discharge,1325.6625,89.2,0
+2026-12-12,ana_72700000,Machadinho jusante,0.0,discharge,1087.7046,76.0,0
+2026-12-13,ana_72700000,Machadinho jusante,0.0,discharge,980.6683,71.8,0
+2026-12-14,ana_72700000,Machadinho jusante,0.0,discharge,1279.8367,86.8,0
+2026-12-15,ana_72700000,Machadinho jusante,0.0,discharge,1280.3733,86.8,0
+2026-12-16,ana_72700000,Machadinho jusante,0.0,discharge,1250.2563,85.1,0
+2026-12-17,ana_72700000,Machadinho jusante,0.0,discharge,1452.535,91.8,1
+2026-10-31,ana_73200080,Itá barramento,62.2,discharge,1228.0,78.2,0
+2026-11-01,ana_73200080,Itá barramento,62.2,discharge,936.9583,65.9,0
+2026-11-02,ana_73200080,Itá barramento,62.2,discharge,1654.6667,91.6,0
+2026-11-03,ana_73200080,Itá barramento,62.2,discharge,2553.25,95.9,0
+2026-11-04,ana_73200080,Itá barramento,62.2,discharge,3859.7917,98.1,0
+2026-11-05,ana_73200080,Itá barramento,62.2,discharge,10308.2917,99.7,0
+2026-11-06,ana_73200080,Itá barramento,62.2,discharge,8006.9167,99.5,0
+2026-11-07,ana_73200080,Itá barramento,62.2,discharge,8416.5,99.5,0
+2026-11-08,ana_73200080,Itá barramento,62.2,discharge,8500.1667,99.5,0
+2026-11-09,ana_73200080,Itá barramento,62.2,discharge,6601.125,99.3,0
+2026-11-10,ana_73200080,Itá barramento,62.2,discharge,3203.7083,97.2,0
+2026-11-11,ana_73200080,Itá barramento,62.2,discharge,3359.375,97.4,0
+2026-11-12,ana_73200080,Itá barramento,62.2,discharge,3782.5,98.0,0
+2026-11-13,ana_73200080,Itá barramento,62.2,discharge,3757.4167,98.0,0
+2026-11-14,ana_73200080,Itá barramento,62.2,discharge,2602.875,96.0,0
+2026-11-15,ana_73200080,Itá barramento,62.2,discharge,913.25,65.1,0
+2026-11-16,ana_73200080,Itá barramento,62.2,discharge,1986.3333,93.5,0
+2026-11-17,ana_73200080,Itá barramento,62.2,discharge,2144.4783,94.3,0
+2026-11-18,ana_73200080,Itá barramento,62.2,discharge,2164.7917,94.3,0
+2026-11-19,ana_73200080,Itá barramento,62.2,discharge,1729.7917,92.0,0
+2026-11-20,ana_73200080,Itá barramento,62.2,discharge,1733.0,92.0,0
+2026-11-21,ana_73200080,Itá barramento,62.2,discharge,2873.5833,96.5,0
+2026-11-22,ana_73200080,Itá barramento,62.2,discharge,4047.5,98.2,0
+2026-11-23,ana_73200080,Itá barramento,62.2,discharge,5116.0,98.9,0
+2026-11-24,ana_73200080,Itá barramento,62.2,discharge,5016.9167,98.8,0
+2026-11-25,ana_73200080,Itá barramento,62.2,discharge,6903.25,99.3,0
+2026-11-26,ana_73200080,Itá barramento,62.2,discharge,4555.375,98.6,0
+2026-11-27,ana_73200080,Itá barramento,62.2,discharge,3807.125,98.0,0
+2026-11-28,ana_73200080,Itá barramento,62.2,discharge,3004.9167,96.8,0
+2026-11-29,ana_73200080,Itá barramento,62.2,discharge,1594.5417,91.1,0
+2026-11-30,ana_73200080,Itá barramento,62.2,discharge,1525.0833,89.7,0
+2026-12-01,ana_73200080,Itá barramento,62.2,discharge,1280.4545,80.2,0
+2026-12-02,ana_73200080,Itá barramento,62.2,discharge,1489.2917,88.1,0
+2026-12-03,ana_73200080,Itá barramento,62.2,discharge,1348.5833,82.7,0
+2026-12-04,ana_73200080,Itá barramento,62.2,discharge,1986.375,93.5,0
+2026-12-05,ana_73200080,Itá barramento,62.2,discharge,1633.9167,91.4,0
+2026-12-06,ana_73200080,Itá barramento,62.2,discharge,1707.3333,91.9,0
+2026-12-07,ana_73200080,Itá barramento,62.2,discharge,1338.7083,82.3,0
+2026-12-08,ana_73200080,Itá barramento,62.2,discharge,1301.0833,80.7,0
+2026-12-09,ana_73200080,Itá barramento,62.2,discharge,1330.2083,81.8,0
+2026-12-10,ana_73200080,Itá barramento,62.2,discharge,1342.0455,82.4,0
+2026-12-11,ana_73200080,Itá barramento,62.2,discharge,1367.7826,83.3,0
+2026-12-12,ana_73200080,Itá barramento,62.2,discharge,1298.875,80.6,0
+2026-12-13,ana_73200080,Itá barramento,62.2,discharge,1167.087,75.4,0
+2026-12-14,ana_73200080,Itá barramento,62.2,discharge,1427.375,85.5,0
+2026-12-15,ana_73200080,Itá barramento,62.2,discharge,1371.6522,83.5,0
+2026-12-16,ana_73200080,Itá barramento,62.2,discharge,1492.25,88.2,0
+2026-12-17,ana_73200080,Itá barramento,62.2,discharge,1548.5,90.7,1
+2026-10-31,ana_74329000,Itapiranga,195.3,discharge,3181.9607,88.1,0
+2026-11-01,ana_74329000,Itapiranga,195.3,discharge,2423.9157,80.1,0
+2026-11-02,ana_74329000,Itapiranga,195.3,discharge,2135.0192,73.4,0
+2026-11-03,ana_74329000,Itapiranga,195.3,discharge,3961.5184,91.3,0
+2026-11-04,ana_74329000,Itapiranga,195.3,discharge,3546.5758,89.7,0
+2026-11-05,ana_74329000,Itapiranga,195.3,discharge,10403.8334,98.5,0
+2026-11-06,ana_74329000,Itapiranga,195.3,discharge,11955.2421,98.9,0
+2026-11-07,ana_74329000,Itapiranga,195.3,discharge,9697.1481,98.2,0
+2026-11-08,ana_74329000,Itapiranga,195.3,discharge,11734.1454,98.8,0
+2026-11-09,ana_74329000,Itapiranga,195.3,discharge,10458.9379,98.5,0
+2026-11-10,ana_74329000,Itapiranga,195.3,discharge,5775.5601,95.5,0
+2026-11-11,ana_74329000,Itapiranga,195.3,discharge,4483.958,92.7,0
+2026-11-12,ana_74329000,Itapiranga,195.3,discharge,4818.1595,93.7,0
+2026-11-13,ana_74329000,Itapiranga,195.3,discharge,4926.7051,93.9,0
+2026-11-14,ana_74329000,Itapiranga,195.3,discharge,4874.1205,93.8,0
+2026-11-15,ana_74329000,Itapiranga,195.3,discharge,3021.4946,86.9,0
+2026-11-16,ana_74329000,Itapiranga,195.3,discharge,2198.4458,75.2,0
+2026-11-17,ana_74329000,Itapiranga,195.3,discharge,3338.756,88.8,0
+2026-11-18,ana_74329000,Itapiranga,195.3,discharge,3314.9121,88.8,0
+2026-11-19,ana_74329000,Itapiranga,195.3,discharge,3602.8899,89.9,0
+2026-11-20,ana_74329000,Itapiranga,195.3,discharge,2971.0817,86.6,0
+2026-11-21,ana_74329000,Itapiranga,195.3,discharge,2879.0921,86.0,0
+2026-11-22,ana_74329000,Itapiranga,195.3,discharge,4975.8042,94.1,0
+2026-11-23,ana_74329000,Itapiranga,195.3,discharge,7067.0657,97.1,0
+2026-11-24,ana_74329000,Itapiranga,195.3,discharge,6732.2075,96.8,0
+2026-11-25,ana_74329000,Itapiranga,195.3,discharge,11792.2131,98.8,0
+2026-11-26,ana_74329000,Itapiranga,195.3,discharge,8844.2317,97.9,0
+2026-11-27,ana_74329000,Itapiranga,195.3,discharge,6301.3201,96.2,0
+2026-11-28,ana_74329000,Itapiranga,195.3,discharge,6001.5299,95.9,0
+2026-11-29,ana_74329000,Itapiranga,195.3,discharge,4258.7849,92.0,0
+2026-11-30,ana_74329000,Itapiranga,195.3,discharge,3164.9252,88.1,0
+2026-12-01,ana_74329000,Itapiranga,195.3,discharge,2786.099,85.3,0
+2026-12-02,ana_74329000,Itapiranga,195.3,discharge,2644.1957,83.7,0
+2026-12-03,ana_74329000,Itapiranga,195.3,discharge,2625.9483,83.4,0
+2026-12-04,ana_74329000,Itapiranga,195.3,discharge,2639.543,83.6,0
+2026-12-05,ana_74329000,Itapiranga,195.3,discharge,2763.4441,85.0,0
+2026-12-06,ana_74329000,Itapiranga,195.3,discharge,2747.2745,84.9,0
+2026-12-07,ana_74329000,Itapiranga,195.3,discharge,2312.6056,78.1,0
+2026-12-08,ana_74329000,Itapiranga,195.3,discharge,2196.0128,75.1,0
+2026-12-09,ana_74329000,Itapiranga,195.3,discharge,2129.198,73.4,0
+2026-12-10,ana_74329000,Itapiranga,195.3,discharge,1989.9823,69.2,0
+2026-12-11,ana_74329000,Itapiranga,195.3,discharge,2057.6108,71.2,0
+2026-12-12,ana_74329000,Itapiranga,195.3,discharge,1829.4033,64.6,0
+2026-12-13,ana_74329000,Itapiranga,195.3,discharge,1915.1285,67.1,0
+2026-12-14,ana_74329000,Itapiranga,195.3,discharge,4075.9163,91.5,0
+2026-12-15,ana_74329000,Itapiranga,195.3,discharge,7804.6617,97.5,0
+2026-12-16,ana_74329000,Itapiranga,195.3,discharge,4531.6265,93.0,0
+2026-12-17,ana_74329000,Itapiranga,195.3,discharge,3763.723,90.6,1
 2026-10-19,ina_60,Pepirí Miní,217.5,level,3.25,66.2,0
 2026-10-20,ina_60,Pepirí Miní,217.5,level,3.6,72.3,0
 2026-10-21,ina_60,Pepirí Miní,217.5,level,2.88,57.7,0
@@ -235,6 +379,54 @@ date,station_id,station,km,variable,value,percentile,partial
 2026-12-14,ina_64,Panambí,334.9,level,3.2,84.7,0
 2026-12-15,ina_64,Panambí,334.9,level,7.7,98.9,0
 2026-12-16,ina_64,Panambí,334.9,level,8.9,99.3,0
+2026-10-31,ana_74800000,Porto Lucena,352.4,discharge,3972.6394,83.7,0
+2026-11-01,ana_74800000,Porto Lucena,352.4,discharge,3916.8826,83.3,0
+2026-11-02,ana_74800000,Porto Lucena,352.4,discharge,3230.4287,77.5,0
+2026-11-03,ana_74800000,Porto Lucena,352.4,discharge,2834.1807,72.3,0
+2026-11-04,ana_74800000,Porto Lucena,352.4,discharge,4409.5734,86.1,0
+2026-11-05,ana_74800000,Porto Lucena,352.4,discharge,5585.4945,90.5,0
+2026-11-06,ana_74800000,Porto Lucena,352.4,discharge,14309.3791,98.6,0
+2026-11-07,ana_74800000,Porto Lucena,352.4,discharge,16076.4619,98.9,0
+2026-11-08,ana_74800000,Porto Lucena,352.4,discharge,13105.6952,98.2,0
+2026-11-09,ana_74800000,Porto Lucena,352.4,discharge,14801.4439,98.7,0
+2026-11-10,ana_74800000,Porto Lucena,352.4,discharge,12825.8669,98.1,0
+2026-11-11,ana_74800000,Porto Lucena,352.4,discharge,7154.5775,94.0,0
+2026-11-12,ana_74800000,Porto Lucena,352.4,discharge,5168.2584,89.1,0
+2026-11-13,ana_74800000,Porto Lucena,352.4,discharge,5865.5093,91.3,0
+2026-11-14,ana_74800000,Porto Lucena,352.4,discharge,5851.8772,91.2,0
+2026-11-15,ana_74800000,Porto Lucena,352.4,discharge,5523.3552,90.3,0
+2026-11-16,ana_74800000,Porto Lucena,352.4,discharge,3885.902,83.0,0
+2026-11-17,ana_74800000,Porto Lucena,352.4,discharge,2678.1333,69.5,0
+2026-11-18,ana_74800000,Porto Lucena,352.4,discharge,4238.2652,85.3,0
+2026-11-19,ana_74800000,Porto Lucena,352.4,discharge,4708.4656,87.4,0
+2026-11-20,ana_74800000,Porto Lucena,352.4,discharge,4762.1308,87.7,0
+2026-11-21,ana_74800000,Porto Lucena,352.4,discharge,3960.6974,83.7,0
+2026-11-22,ana_74800000,Porto Lucena,352.4,discharge,3744.0309,82.0,0
+2026-11-23,ana_74800000,Porto Lucena,352.4,discharge,5820.1579,91.2,0
+2026-11-24,ana_74800000,Porto Lucena,352.4,discharge,8880.5995,95.9,0
+2026-11-25,ana_74800000,Porto Lucena,352.4,discharge,11204.8477,97.4,0
+2026-11-26,ana_74800000,Porto Lucena,352.4,discharge,17475.3035,99.2,0
+2026-11-27,ana_74800000,Porto Lucena,352.4,discharge,13671.6887,98.4,0
+2026-11-28,ana_74800000,Porto Lucena,352.4,discharge,9648.2386,96.6,0
+2026-11-29,ana_74800000,Porto Lucena,352.4,discharge,8798.8722,95.8,0
+2026-11-30,ana_74800000,Porto Lucena,352.4,discharge,6365.3183,92.4,0
+2026-12-01,ana_74800000,Porto Lucena,352.4,discharge,4490.9256,86.5,0
+2026-12-02,ana_74800000,Porto Lucena,352.4,discharge,4040.0354,84.1,0
+2026-12-03,ana_74800000,Porto Lucena,352.4,discharge,3671.8618,81.5,0
+2026-12-04,ana_74800000,Porto Lucena,352.4,discharge,3449.7645,79.6,0
+2026-12-05,ana_74800000,Porto Lucena,352.4,discharge,3277.9612,78.0,0
+2026-12-06,ana_74800000,Porto Lucena,352.4,discharge,3369.1843,78.9,0
+2026-12-07,ana_74800000,Porto Lucena,352.4,discharge,3243.1679,77.6,0
+2026-12-08,ana_74800000,Porto Lucena,352.4,discharge,2961.7596,74.2,0
+2026-12-09,ana_74800000,Porto Lucena,352.4,discharge,2571.8408,67.7,0
+2026-12-10,ana_74800000,Porto Lucena,352.4,discharge,2620.6467,68.5,0
+2026-12-11,ana_74800000,Porto Lucena,352.4,discharge,2526.6392,66.8,0
+2026-12-12,ana_74800000,Porto Lucena,352.4,discharge,2450.7149,65.2,0
+2026-12-13,ana_74800000,Porto Lucena,352.4,discharge,2945.5139,73.9,0
+2026-12-14,ana_74800000,Porto Lucena,352.4,discharge,9220.7253,96.2,0
+2026-12-15,ana_74800000,Porto Lucena,352.4,discharge,18381.7399,99.3,0
+2026-12-16,ana_74800000,Porto Lucena,352.4,discharge,15788.3156,98.9,0
+2026-12-17,ana_74800000,Porto Lucena,352.4,discharge,10320.8336,97.0,1
 2026-10-19,ina_65,San Javier,363.5,discharge,4375.0,85.3,0
 2026-10-20,ina_65,San Javier,363.5,discharge,2954.0,74.9,0
 2026-10-21,ina_65,San Javier,363.5,discharge,3019.0,75.6,0
@@ -707,6 +899,54 @@ date,station_id,station,km,variable,value,percentile,partial
 2026-12-14,ina_72,Paso de los Libres,647.9,discharge,4418.3,60.9,0
 2026-12-15,ina_72,Paso de los Libres,647.9,discharge,5384.0,69.4,0
 2026-12-16,ina_72,Paso de los Libres,647.9,discharge,8376.0,84.6,0
+2026-10-31,ana_77150000,Uruguaiana,651.5,discharge,13547.2621,94.6,0
+2026-11-01,ana_77150000,Uruguaiana,651.5,discharge,12429.144,93.0,0
+2026-11-02,ana_77150000,Uruguaiana,651.5,discharge,11007.0557,90.6,0
+2026-11-03,ana_77150000,Uruguaiana,651.5,discharge,9460.9077,87.0,0
+2026-11-04,ana_77150000,Uruguaiana,651.5,discharge,8011.453,82.2,0
+2026-11-05,ana_77150000,Uruguaiana,651.5,discharge,7066.9494,77.9,0
+2026-11-06,ana_77150000,Uruguaiana,651.5,discharge,7316.527,79.1,0
+2026-11-07,ana_77150000,Uruguaiana,651.5,discharge,8302.7614,83.2,0
+2026-11-08,ana_77150000,Uruguaiana,651.5,discharge,9898.3343,88.2,0
+2026-11-09,ana_77150000,Uruguaiana,651.5,discharge,11288.7838,91.2,0
+2026-11-10,ana_77150000,Uruguaiana,651.5,discharge,12214.803,92.7,0
+2026-11-11,ana_77150000,Uruguaiana,651.5,discharge,12960.5453,93.9,0
+2026-11-12,ana_77150000,Uruguaiana,651.5,discharge,13445.5522,94.5,0
+2026-11-13,ana_77150000,Uruguaiana,651.5,discharge,13478.8652,94.5,0
+2026-11-14,ana_77150000,Uruguaiana,651.5,discharge,12857.047,93.6,0
+2026-11-15,ana_77150000,Uruguaiana,651.5,discharge,11804.3928,92.1,0
+2026-11-16,ana_77150000,Uruguaiana,651.5,discharge,10721.3415,89.9,0
+2026-11-17,ana_77150000,Uruguaiana,651.5,discharge,9618.699,87.4,0
+2026-11-18,ana_77150000,Uruguaiana,651.5,discharge,8335.5642,83.2,0
+2026-11-19,ana_77150000,Uruguaiana,651.5,discharge,6909.9142,77.2,0
+2026-11-20,ana_77150000,Uruguaiana,651.5,discharge,6484.4778,74.8,0
+2026-11-21,ana_77150000,Uruguaiana,651.5,discharge,6695.874,76.1,0
+2026-11-22,ana_77150000,Uruguaiana,651.5,discharge,6930.2902,77.3,0
+2026-11-23,ana_77150000,Uruguaiana,651.5,discharge,6893.9867,77.1,0
+2026-11-24,ana_77150000,Uruguaiana,651.5,discharge,6778.7665,76.6,0
+2026-11-25,ana_77150000,Uruguaiana,651.5,discharge,7384.6769,79.5,0
+2026-11-26,ana_77150000,Uruguaiana,651.5,discharge,8701.3397,84.5,0
+2026-11-27,ana_77150000,Uruguaiana,651.5,discharge,10011.5152,88.5,0
+2026-11-28,ana_77150000,Uruguaiana,651.5,discharge,11177.7974,91.0,0
+2026-11-29,ana_77150000,Uruguaiana,651.5,discharge,12089.6217,92.6,0
+2026-11-30,ana_77150000,Uruguaiana,651.5,discharge,12676.9704,93.4,0
+2026-12-01,ana_77150000,Uruguaiana,651.5,discharge,13056.236,94.0,0
+2026-12-02,ana_77150000,Uruguaiana,651.5,discharge,12875.9474,93.6,0
+2026-12-03,ana_77150000,Uruguaiana,651.5,discharge,11936.2261,92.3,0
+2026-12-04,ana_77150000,Uruguaiana,651.5,discharge,10576.3393,89.6,0
+2026-12-05,ana_77150000,Uruguaiana,651.5,discharge,8935.2138,85.3,0
+2026-12-06,ana_77150000,Uruguaiana,651.5,discharge,7459.6446,79.8,0
+2026-12-07,ana_77150000,Uruguaiana,651.5,discharge,6322.8286,74.0,0
+2026-12-08,ana_77150000,Uruguaiana,651.5,discharge,5577.6777,68.7,0
+2026-12-09,ana_77150000,Uruguaiana,651.5,discharge,5129.6327,65.2,0
+2026-12-10,ana_77150000,Uruguaiana,651.5,discharge,4840.3111,62.5,0
+2026-12-11,ana_77150000,Uruguaiana,651.5,discharge,4503.2193,59.7,0
+2026-12-12,ana_77150000,Uruguaiana,651.5,discharge,4232.0061,56.8,0
+2026-12-13,ana_77150000,Uruguaiana,651.5,discharge,4338.8755,58.2,0
+2026-12-14,ana_77150000,Uruguaiana,651.5,discharge,5138.1009,65.2,0
+2026-12-15,ana_77150000,Uruguaiana,651.5,discharge,6382.6516,74.3,0
+2026-12-16,ana_77150000,Uruguaiana,651.5,discharge,9196.8617,86.2,0
+2026-12-17,ana_77150000,Uruguaiana,651.5,discharge,10600.1909,89.7,1
 2026-10-19,ina_74,Monte Caseros,728.1,level,7.1,97.4,0
 2026-10-20,ina_74,Monte Caseros,728.1,level,7.02,97.2,0
 2026-10-21,ina_74,Monte Caseros,728.1,level,6.8,96.9,0

@@ -46,7 +46,7 @@ date,station_id,station,km,variable,value,percentile,partial
 2026-12-14,ana_72700000,Machadinho jusante,0.0,discharge,1279.8367,86.8,0
 2026-12-15,ana_72700000,Machadinho jusante,0.0,discharge,1280.3733,86.8,0
 2026-12-16,ana_72700000,Machadinho jusante,0.0,discharge,1250.2563,85.1,0
-2026-12-17,ana_72700000,Machadinho jusante,0.0,discharge,1424.3625,91.5,1
+2026-12-17,ana_72700000,Machadinho jusante,0.0,discharge,1271.6936,86.4,1
 2026-10-31,ana_73200080,Itá barramento,62.2,discharge,1228.0,78.2,0
 2026-11-01,ana_73200080,Itá barramento,62.2,discharge,936.9583,65.9,0
 2026-11-02,ana_73200080,Itá barramento,62.2,discharge,1654.6667,91.6,0
@@ -94,7 +94,7 @@ date,station_id,station,km,variable,value,percentile,partial
 2026-12-14,ana_73200080,Itá barramento,62.2,discharge,1427.375,85.5,0
 2026-12-15,ana_73200080,Itá barramento,62.2,discharge,1371.6522,83.5,0
 2026-12-16,ana_73200080,Itá barramento,62.2,discharge,1492.25,88.2,0
-2026-12-17,ana_73200080,Itá barramento,62.2,discharge,1530.375,90.0,1
+2026-12-17,ana_73200080,Itá barramento,62.2,discharge,1400.1,84.5,1
 2026-10-31,ana_74329000,Itapiranga,195.3,discharge,3181.9607,88.1,0
 2026-11-01,ana_74329000,Itapiranga,195.3,discharge,2423.9157,80.1,0
 2026-11-02,ana_74329000,Itapiranga,195.3,discharge,2135.0192,73.4,0
@@ -142,7 +142,7 @@ date,station_id,station,km,variable,value,percentile,partial
 2026-12-14,ana_74329000,Itapiranga,195.3,discharge,4075.9163,91.5,0
 2026-12-15,ana_74329000,Itapiranga,195.3,discharge,7804.6617,97.5,0
 2026-12-16,ana_74329000,Itapiranga,195.3,discharge,4531.6265,93.0,0
-2026-12-17,ana_74329000,Itapiranga,195.3,discharge,3841.1235,90.8,1
+2026-12-17,ana_74329000,Itapiranga,195.3,discharge,3829.9757,90.8,1
 2026-10-19,ina_60,Pepirí Miní,217.5,level,3.25,66.2,0
 2026-10-20,ina_60,Pepirí Miní,217.5,level,3.6,72.3,0
 2026-10-21,ina_60,Pepirí Miní,217.5,level,2.88,57.7,0
@@ -202,6 +202,7 @@ date,station_id,station,km,variable,value,percentile,partial
 2026-12-14,ina_60,Pepirí Miní,217.5,level,2.7,54.9,0
 2026-12-15,ina_60,Pepirí Miní,217.5,level,12.42,98.4,0
 2026-12-16,ina_60,Pepirí Miní,217.5,level,7.2,91.0,0
+2026-12-17,ina_60,Pepirí Miní,217.5,level,5.6,86.4,1
 2026-10-19,ina_61,El Soberbio,249.7,discharge,2720.0,75.0,0
 2026-10-20,ina_61,El Soberbio,249.7,discharge,2781.0,76.4,0
 2026-10-21,ina_61,El Soberbio,249.7,discharge,2418.0,70.5,0
@@ -261,6 +262,7 @@ date,station_id,station,km,variable,value,percentile,partial
 2026-12-14,ina_61,El Soberbio,249.7,discharge,2241.0,66.2,0
 2026-12-15,ina_61,El Soberbio,249.7,discharge,12701.0,98.6,0
 2026-12-16,ina_61,El Soberbio,249.7,discharge,7618.0,95.8,0
+2026-12-17,ina_61,El Soberbio,249.7,discharge,4698.0,89.7,1
 2026-10-19,ina_63,Alba Posse,305.8,level,4.75,85.2,0
 2026-10-20,ina_63,Alba Posse,305.8,level,3.85,75.9,0
 2026-10-21,ina_63,Alba Posse,305.8,level,3.9,77.1,0
@@ -320,6 +322,7 @@ date,station_id,station,km,variable,value,percentile,partial
 2026-12-14,ina_63,Alba Posse,305.8,level,3.9,77.1,0
 2026-12-15,ina_63,Alba Posse,305.8,level,9.15,98.3,0
 2026-12-16,ina_63,Alba Posse,305.8,level,9.5,98.5,0
+2026-12-17,ina_63,Alba Posse,305.8,level,6.7,94.9,1
 2026-10-19,ina_64,Panambí,334.9,level,4.45,93.6,0
 2026-10-20,ina_64,Panambí,334.9,level,3.9,90.6,0
 2026-10-21,ina_64,Panambí,334.9,level,3.8,90.1,0
@@ -379,6 +382,7 @@ date,station_id,station,km,variable,value,percentile,partial
 2026-12-14,ina_64,Panambí,334.9,level,3.2,84.7,0
 2026-12-15,ina_64,Panambí,334.9,level,7.7,98.9,0
 2026-12-16,ina_64,Panambí,334.9,level,8.9,99.3,0
+2026-12-17,ina_64,Panambí,334.9,level,7.5,98.9,1
 2026-10-31,ana_74800000,Porto Lucena,352.4,discharge,3972.6394,83.7,0
 2026-11-01,ana_74800000,Porto Lucena,352.4,discharge,3916.8826,83.3,0
 2026-11-02,ana_74800000,Porto Lucena,352.4,discharge,3230.4287,77.5,0
@@ -426,7 +430,7 @@ date,station_id,station,km,variable,value,percentile,partial
 2026-12-14,ana_74800000,Porto Lucena,352.4,discharge,9220.7253,96.2,0
 2026-12-15,ana_74800000,Porto Lucena,352.4,discharge,18381.7399,99.3,0
 2026-12-16,ana_74800000,Porto Lucena,352.4,discharge,15788.3156,98.9,0
-2026-12-17,ana_74800000,Porto Lucena,352.4,discharge,9491.3663,96.4,1
+2026-12-17,ana_74800000,Porto Lucena,352.4,discharge,9137.477,96.2,1
 2026-10-19,ina_65,San Javier,363.5,discharge,4375.0,85.3,0
 2026-10-20,ina_65,San Javier,363.5,discharge,2954.0,74.9,0
 2026-10-21,ina_65,San Javier,363.5,discharge,3019.0,75.6,0
@@ -486,6 +490,7 @@ date,station_id,station,km,variable,value,percentile,partial
 2026-12-14,ina_65,San Javier,363.5,discharge,6640.2,93.0,0
 2026-12-15,ina_65,San Javier,363.5,discharge,15322.0,98.9,0
 2026-12-16,ina_65,San Javier,363.5,discharge,16395.0,99.1,0
+2026-12-17,ina_65,San Javier,363.5,discharge,9065.0,96.1,1
 2026-10-19,ina_66,Puerto Concepción,414.7,level,5.73,93.3,0
 2026-10-20,ina_66,Puerto Concepción,414.7,level,4.5,88.0,0
 2026-10-21,ina_66,Puerto Concepción,414.7,level,3.4,79.1,0
@@ -545,6 +550,7 @@ date,station_id,station,km,variable,value,percentile,partial
 2026-12-14,ina_66,Puerto Concepción,414.7,level,2.57,58.6,0
 2026-12-15,ina_66,Puerto Concepción,414.7,level,7.0,95.7,0
 2026-12-16,ina_66,Puerto Concepción,414.7,level,10.9,98.9,0
+2026-12-17,ina_66,Puerto Concepción,414.7,level,11.2,99.0,1
 2026-10-19,ina_67,Garruchos,424.6,discharge,6904.56,89.4,0
 2026-10-20,ina_67,Garruchos,424.6,discharge,4706.28,81.3,0
 2026-10-21,ina_67,Garruchos,424.6,discharge,3141.1,67.9,0
@@ -604,6 +610,7 @@ date,station_id,station,km,variable,value,percentile,partial
 2026-12-14,ina_67,Garruchos,424.6,discharge,2905.375,64.8,0
 2026-12-15,ina_67,Garruchos,424.6,discharge,10017.7,94.7,0
 2026-12-16,ina_67,Garruchos,424.6,discharge,16768.0,98.8,0
+2026-12-17,ina_67,Garruchos,424.6,discharge,17210.3,98.9,1
 2026-10-19,ina_68,Santo Tomé,479.9,discharge,9160.0,94.1,0
 2026-10-20,ina_68,Santo Tomé,479.9,discharge,7230.0,90.8,0
 2026-10-21,ina_68,Santo Tomé,479.9,discharge,5343.0,85.3,0
@@ -663,6 +670,7 @@ date,station_id,station,km,variable,value,percentile,partial
 2026-12-14,ina_68,Santo Tomé,479.9,discharge,3209.375,70.6,0
 2026-12-15,ina_68,Santo Tomé,479.9,discharge,8718.0,93.4,0
 2026-12-16,ina_68,Santo Tomé,479.9,discharge,13321.0,97.5,0
+2026-12-17,ina_68,Santo Tomé,479.9,discharge,15008.0,98.1,1
 2026-10-19,ina_69,Alvear,561.0,level,9.98,97.2,0
 2026-10-20,ina_69,Alvear,561.0,level,9.55,96.6,0
 2026-10-21,ina_69,Alvear,561.0,level,9.08,95.8,0
@@ -722,6 +730,7 @@ date,station_id,station,km,variable,value,percentile,partial
 2026-12-14,ina_69,Alvear,561.0,level,4.26,64.7,0
 2026-12-15,ina_69,Alvear,561.0,level,4.61,69.0,0
 2026-12-16,ina_69,Alvear,561.0,level,7.4,90.1,0
+2026-12-17,ina_69,Alvear,561.0,level,8.4,94.2,1
 2026-10-19,ina_70,La Cruz,573.4,level,9.94,97.2,0
 2026-10-20,ina_70,La Cruz,573.4,level,9.52,96.7,0
 2026-10-21,ina_70,La Cruz,573.4,level,9.04,95.7,0
@@ -781,6 +790,7 @@ date,station_id,station,km,variable,value,percentile,partial
 2026-12-14,ina_70,La Cruz,573.4,level,4.2,63.7,0
 2026-12-15,ina_70,La Cruz,573.4,level,4.58,68.5,0
 2026-12-16,ina_70,La Cruz,573.4,level,7.1,89.1,0
+2026-12-17,ina_70,La Cruz,573.4,level,8.24,93.5,1
 2026-10-19,ina_71,Yapeyú,609.9,level,9.6,97.6,0
 2026-10-20,ina_71,Yapeyú,609.9,level,9.3,97.2,0
 2026-10-21,ina_71,Yapeyú,609.9,level,8.9,96.7,0
@@ -840,6 +850,7 @@ date,station_id,station,km,variable,value,percentile,partial
 2026-12-14,ina_71,Yapeyú,609.9,level,3.9,64.2,0
 2026-12-15,ina_71,Yapeyú,609.9,level,4.54,71.8,0
 2026-12-16,ina_71,Yapeyú,609.9,level,6.34,87.2,0
+2026-12-17,ina_71,Yapeyú,609.9,level,7.48,93.1,1
 2026-10-19,ina_72,Paso de los Libres,647.9,discharge,17057.0,97.7,0
 2026-10-20,ina_72,Paso de los Libres,647.9,discharge,16099.0,97.2,0
 2026-10-21,ina_72,Paso de los Libres,647.9,discharge,14736.0,96.4,0
@@ -899,6 +910,7 @@ date,station_id,station,km,variable,value,percentile,partial
 2026-12-14,ina_72,Paso de los Libres,647.9,discharge,4418.3,60.9,0
 2026-12-15,ina_72,Paso de los Libres,647.9,discharge,5384.0,69.4,0
 2026-12-16,ina_72,Paso de los Libres,647.9,discharge,8376.0,84.6,0
+2026-12-17,ina_72,Paso de los Libres,647.9,discharge,10469.0,90.8,1
 2026-10-31,ana_77150000,Uruguaiana,651.5,discharge,13547.2621,94.6,0
 2026-11-01,ana_77150000,Uruguaiana,651.5,discharge,12429.144,93.0,0
 2026-11-02,ana_77150000,Uruguaiana,651.5,discharge,11007.0557,90.6,0
@@ -946,7 +958,7 @@ date,station_id,station,km,variable,value,percentile,partial
 2026-12-14,ana_77150000,Uruguaiana,651.5,discharge,5138.1009,65.2,0
 2026-12-15,ana_77150000,Uruguaiana,651.5,discharge,6382.6516,74.3,0
 2026-12-16,ana_77150000,Uruguaiana,651.5,discharge,9196.8617,86.2,0
-2026-12-17,ana_77150000,Uruguaiana,651.5,discharge,10835.4677,90.2,1
+2026-12-17,ana_77150000,Uruguaiana,651.5,discharge,10951.1185,90.5,1
 2026-10-19,ina_74,Monte Caseros,728.1,level,7.1,97.4,0
 2026-10-20,ina_74,Monte Caseros,728.1,level,7.02,97.2,0
 2026-10-21,ina_74,Monte Caseros,728.1,level,6.8,96.9,0
@@ -1006,6 +1018,7 @@ date,station_id,station,km,variable,value,percentile,partial
 2026-12-14,ina_74,Monte Caseros,728.1,level,3.12,61.3,0
 2026-12-15,ina_74,Monte Caseros,728.1,level,3.72,71.9,0
 2026-12-16,ina_74,Monte Caseros,728.1,level,3.92,74.8,0
+2026-12-17,ina_74,Monte Caseros,728.1,level,4.85,86.7,1
 2026-10-19,ina_75,Mocoretá,782.8,level,9.02,79.8,0
 2026-10-20,ina_75,Mocoretá,782.8,level,9.2,87.7,0
 2026-10-21,ina_75,Mocoretá,782.8,level,9.34,93.7,0
@@ -1065,6 +1078,7 @@ date,station_id,station,km,variable,value,percentile,partial
 2026-12-14,ina_75,Mocoretá,782.8,level,7.34,24.5,0
 2026-12-15,ina_75,Mocoretá,782.8,level,7.36,24.9,0
 2026-12-16,ina_75,Mocoretá,782.8,level,7.16,20.4,0
+2026-12-17,ina_75,Mocoretá,782.8,level,7.0,17.8,1
 2026-10-19,ina_77,Salto Grande Arriba,846.0,discharge,18254.0,96.8,0
 2026-10-20,ina_77,Salto Grande Arriba,846.0,discharge,17962.0,96.7,0
 2026-10-21,ina_77,Salto Grande Arriba,846.0,discharge,17241.0,96.3,0
@@ -1124,6 +1138,7 @@ date,station_id,station,km,variable,value,percentile,partial
 2026-12-14,ina_77,Salto Grande Arriba,846.0,discharge,6696.0,70.7,0
 2026-12-15,ina_77,Salto Grande Arriba,846.0,discharge,8407.0,79.3,0
 2026-12-16,ina_77,Salto Grande Arriba,846.0,discharge,8844.0,81.2,0
+2026-12-17,ina_77,Salto Grande Arriba,846.0,discharge,10118.0,86.0,1
 2026-10-19,ina_79,Concordia,861.8,level,10.66,95.7,0
 2026-10-20,ina_79,Concordia,861.8,level,10.62,95.7,0
 2026-10-21,ina_79,Concordia,861.8,level,10.56,95.6,0
@@ -1183,6 +1198,7 @@ date,station_id,station,km,variable,value,percentile,partial
 2026-12-14,ina_79,Concordia,861.8,level,6.24,73.6,0
 2026-12-15,ina_79,Concordia,861.8,level,7.3,83.6,0
 2026-12-16,ina_79,Concordia,861.8,level,7.96,86.9,0
+2026-12-17,ina_79,Concordia,861.8,level,8.4,89.0,1
 2026-10-19,ina_80,Colón,955.0,level,6.79,95.7,0
 2026-10-20,ina_80,Colón,955.0,level,6.79,95.7,0
 2026-10-21,ina_80,Colón,955.0,level,6.71,95.4,0
@@ -1242,6 +1258,7 @@ date,station_id,station,km,variable,value,percentile,partial
 2026-12-14,ina_80,Colón,955.0,level,3.48,72.1,0
 2026-12-15,ina_80,Colón,955.0,level,3.56,73.4,0
 2026-12-16,ina_80,Colón,955.0,level,3.96,79.6,0
+2026-12-17,ina_80,Colón,955.0,level,4.56,85.9,1
 2026-10-19,ina_81,Concepción del Uruguay,984.8,level,5.46,95.9,0
 2026-10-20,ina_81,Concepción del Uruguay,984.8,level,5.36,95.6,0
 2026-10-21,ina_81,Concepción del Uruguay,984.8,level,5.3,95.4,0
@@ -1301,6 +1318,7 @@ date,station_id,station,km,variable,value,percentile,partial
 2026-12-14,ina_81,Concepción del Uruguay,984.8,level,2.78,71.1,0
 2026-12-15,ina_81,Concepción del Uruguay,984.8,level,2.76,70.7,0
 2026-12-16,ina_81,Concepción del Uruguay,984.8,level,3.16,78.9,0
+2026-12-17,ina_81,Concepción del Uruguay,984.8,level,3.48,83.7,1
 2026-10-19,ina_82,Campichuelo,1009.5,level,4.46,95.3,0
 2026-10-20,ina_82,Campichuelo,1009.5,level,4.4,95.1,0
 2026-10-21,ina_82,Campichuelo,1009.5,level,4.3,94.7,0
@@ -1360,6 +1378,7 @@ date,station_id,station,km,variable,value,percentile,partial
 2026-12-14,ina_82,Campichuelo,1009.5,level,2.24,64.8,0
 2026-12-15,ina_82,Campichuelo,1009.5,level,2.26,65.7,0
 2026-12-16,ina_82,Campichuelo,1009.5,level,2.4,69.9,0
+2026-12-17,ina_82,Campichuelo,1009.5,level,2.7,77.4,1
 2026-10-19,ina_84,Boca Gualeguaychú,1055.6,level,2.98,95.9,0
 2026-10-20,ina_84,Boca Gualeguaychú,1055.6,level,2.9,95.5,0
 2026-10-21,ina_84,Boca Gualeguaychú,1055.6,level,2.74,93.7,0
@@ -1419,3 +1438,4 @@ date,station_id,station,km,variable,value,percentile,partial
 2026-12-14,ina_84,Boca Gualeguaychú,1055.6,level,1.7,62.3,0
 2026-12-15,ina_84,Boca Gualeguaychú,1055.6,level,1.6,56.6,0
 2026-12-16,ina_84,Boca Gualeguaychú,1055.6,level,1.84,69.4,0
+2026-12-17,ina_84,Boca Gualeguaychú,1055.6,level,1.9,72.4,1

@@ -478,7 +478,8 @@ date,station_id,station,km,variable,value,percentile,partial
 2026-12-15,ana_74800000,Porto Lucena,352.4,discharge,18381.7399,99.3,0
 2026-12-16,ana_74800000,Porto Lucena,352.4,discharge,15788.3156,98.9,0
 2026-12-17,ana_74800000,Porto Lucena,352.4,discharge,7964.1577,95.0,0
-2026-12-18,ana_74800000,Porto Lucena,352.4,discharge,5336.7145,89.7,0
+2026-12-18,ana_74800000,Porto Lucena,352.4,discharge,5329.9771,89.7,0
+2026-12-19,ana_74800000,Porto Lucena,352.4,discharge,4694.36,87.4,1
 2026-10-21,ina_65,San Javier,363.5,discharge,3019.0,75.6,0
 2026-10-22,ina_65,San Javier,363.5,discharge,2556.0,69.7,0
 2026-10-23,ina_65,San Javier,363.5,discharge,3035.0,75.9,0
@@ -999,7 +1000,8 @@ date,station_id,station,km,variable,value,percentile,partial
 2026-12-15,ana_77150000,Uruguaiana,651.5,discharge,6382.6516,74.3,0
 2026-12-16,ana_77150000,Uruguaiana,651.5,discharge,9196.8617,86.2,0
 2026-12-17,ana_77150000,Uruguaiana,651.5,discharge,11406.0331,91.4,0
-2026-12-18,ana_77150000,Uruguaiana,651.5,discharge,12901.7169,93.7,0
+2026-12-18,ana_77150000,Uruguaiana,651.5,discharge,12907.0183,93.7,0
+2026-12-19,ana_77150000,Uruguaiana,651.5,discharge,13493.9493,94.5,1
 2026-10-21,ina_74,Monte Caseros,728.1,level,6.8,96.9,0
 2026-10-22,ina_74,Monte Caseros,728.1,level,6.52,96.3,0
 2026-10-23,ina_74,Monte Caseros,728.1,level,6.21,95.5,0

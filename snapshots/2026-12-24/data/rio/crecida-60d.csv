@@ -53,7 +53,7 @@ date,station_id,station,km,variable,value,percentile,partial
 2026-12-21,ana_72700000,Machadinho jusante,0.0,discharge,981.9946,71.8,0
 2026-12-22,ana_72700000,Machadinho jusante,0.0,discharge,1060.8308,74.8,0
 2026-12-23,ana_72700000,Machadinho jusante,0.0,discharge,1106.535,76.8,0
-2026-12-24,ana_72700000,Machadinho jusante,0.0,discharge,1363.566,90.7,1
+2026-12-24,ana_72700000,Machadinho jusante,0.0,discharge,1285.6675,86.8,1
 2026-10-31,ana_73200080,Itá barramento,62.2,discharge,1228.0,78.2,0
 2026-11-01,ana_73200080,Itá barramento,62.2,discharge,936.9583,65.9,0
 2026-11-02,ana_73200080,Itá barramento,62.2,discharge,1654.6667,91.6,0
@@ -108,7 +108,7 @@ date,station_id,station,km,variable,value,percentile,partial
 2026-12-21,ana_73200080,Itá barramento,62.2,discharge,1026.8261,69.3,0
 2026-12-22,ana_73200080,Itá barramento,62.2,discharge,1060.875,70.8,0
 2026-12-23,ana_73200080,Itá barramento,62.2,discharge,1145.2917,74.6,0
-2026-12-24,ana_73200080,Itá barramento,62.2,discharge,1453.2,86.5,1
+2026-12-24,ana_73200080,Itá barramento,62.2,discharge,1394.8571,84.3,1
 2026-10-31,ana_74329000,Itapiranga,195.3,discharge,3181.9607,88.1,0
 2026-11-01,ana_74329000,Itapiranga,195.3,discharge,2423.9157,80.1,0
 2026-11-02,ana_74329000,Itapiranga,195.3,discharge,2135.0192,73.4,0
@@ -163,7 +163,7 @@ date,station_id,station,km,variable,value,percentile,partial
 2026-12-21,ana_74329000,Itapiranga,195.3,discharge,2518.0763,81.7,0
 2026-12-22,ana_74329000,Itapiranga,195.3,discharge,2364.7199,79.2,0
 2026-12-23,ana_74329000,Itapiranga,195.3,discharge,2251.6661,76.8,0
-2026-12-24,ana_74329000,Itapiranga,195.3,discharge,1597.0245,56.0,1
+2026-12-24,ana_74329000,Itapiranga,195.3,discharge,1757.1465,62.1,1
 2026-10-26,ina_60,Pepirí Miní,217.5,level,9.9,97.2,0
 2026-10-27,ina_60,Pepirí Miní,217.5,level,7.7,93.3,0
 2026-10-28,ina_60,Pepirí Miní,217.5,level,6.0,87.6,0
@@ -276,7 +276,7 @@ date,station_id,station,km,variable,value,percentile,partial
 2026-12-21,ana_74500000,Alto Uruguai,243.8,discharge,3400.5356,84.5,0
 2026-12-22,ana_74500000,Alto Uruguai,243.8,discharge,2840.3391,78.9,0
 2026-12-23,ana_74500000,Alto Uruguai,243.8,discharge,2544.421,74.2,0
-2026-12-24,ana_74500000,Alto Uruguai,243.8,discharge,2538.5117,74.2,1
+2026-12-24,ana_74500000,Alto Uruguai,243.8,discharge,2411.6894,71.5,1
 2026-10-26,ina_61,El Soberbio,249.7,discharge,11284.0,98.1,0
 2026-10-27,ina_61,El Soberbio,249.7,discharge,6913.0,95.0,0
 2026-10-28,ina_61,El Soberbio,249.7,discharge,5195.0,91.5,0
@@ -508,7 +508,7 @@ date,station_id,station,km,variable,value,percentile,partial
 2026-12-21,ana_74800000,Porto Lucena,352.4,discharge,5552.2783,90.4,0
 2026-12-22,ana_74800000,Porto Lucena,352.4,discharge,3887.8476,83.0,0
 2026-12-23,ana_74800000,Porto Lucena,352.4,discharge,3451.2516,79.6,0
-2026-12-24,ana_74800000,Porto Lucena,352.4,discharge,3034.2761,75.1,1
+2026-12-24,ana_74800000,Porto Lucena,352.4,discharge,3020.0889,75.0,1
 2026-10-26,ina_65,San Javier,363.5,discharge,17039.0,99.2,0
 2026-10-27,ina_65,San Javier,363.5,discharge,11655.0,97.8,0
 2026-10-28,ina_65,San Javier,363.5,discharge,7711.0,94.7,0
@@ -796,7 +796,7 @@ date,station_id,station,km,variable,value,percentile,partial
 2026-12-21,ana_75780000,Passo São Borja,488.2,discharge,8040.5633,91.2,0
 2026-12-22,ana_75780000,Passo São Borja,488.2,discharge,7528.1248,89.9,0
 2026-12-23,ana_75780000,Passo São Borja,488.2,discharge,6595.0718,87.5,0
-2026-12-24,ana_75780000,Passo São Borja,488.2,discharge,6050.2425,85.5,1
+2026-12-24,ana_75780000,Passo São Borja,488.2,discharge,6011.2953,85.4,1
 2026-10-26,ina_69,Alvear,561.0,level,7.4,90.1,0
 2026-10-27,ina_69,Alvear,561.0,level,8.57,94.6,0
 2026-10-28,ina_69,Alvear,561.0,level,9.03,95.7,0
@@ -1087,7 +1087,7 @@ date,station_id,station,km,variable,value,percentile,partial
 2026-12-21,ana_77150000,Uruguaiana,651.5,discharge,13845.157,94.8,0
 2026-12-22,ana_77150000,Uruguaiana,651.5,discharge,13346.9217,94.3,0
 2026-12-23,ana_77150000,Uruguaiana,651.5,discharge,12782.0028,93.6,0
-2026-12-24,ana_77150000,Uruguaiana,651.5,discharge,12387.7361,93.0,1
+2026-12-24,ana_77150000,Uruguaiana,651.5,discharge,12329.2903,92.8,1
 2026-10-26,ina_74,Monte Caseros,728.1,level,5.0,88.2,0
 2026-10-27,ina_74,Monte Caseros,728.1,level,5.18,89.6,0
 2026-10-28,ina_74,Monte Caseros,728.1,level,5.58,92.5,0

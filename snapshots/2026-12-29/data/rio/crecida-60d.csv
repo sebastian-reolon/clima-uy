@@ -528,7 +528,8 @@ date,station_id,station,km,variable,value,percentile,partial
 2026-12-25,ana_74800000,Porto Lucena,352.4,discharge,2819.0889,72.0,0
 2026-12-26,ana_74800000,Porto Lucena,352.4,discharge,2481.3933,66.0,0
 2026-12-27,ana_74800000,Porto Lucena,352.4,discharge,2253.819,60.8,0
-2026-12-28,ana_74800000,Porto Lucena,352.4,discharge,2278.5068,61.5,0
+2026-12-28,ana_74800000,Porto Lucena,352.4,discharge,2279.9927,61.5,0
+2026-12-29,ana_74800000,Porto Lucena,352.4,discharge,2389.7955,63.9,1
 2026-10-31,ina_65,San Javier,363.5,discharge,3729.0,81.3,0
 2026-11-01,ina_65,San Javier,363.5,discharge,3604.0,80.4,0
 2026-11-02,ina_65,San Javier,363.5,discharge,3035.0,75.9,0
@@ -821,6 +822,7 @@ date,station_id,station,km,variable,value,percentile,partial
 2026-12-26,ana_75780000,Passo São Borja,488.2,discharge,4480.2264,76.9,0
 2026-12-27,ana_75780000,Passo São Borja,488.2,discharge,4023.5126,73.2,0
 2026-12-28,ana_75780000,Passo São Borja,488.2,discharge,3631.5909,69.2,0
+2026-12-29,ana_75780000,Passo São Borja,488.2,discharge,3501.5117,67.5,1
 2026-10-31,ina_69,Alvear,561.0,level,8.87,95.4,0
 2026-11-01,ina_69,Alvear,561.0,level,8.22,93.5,0
 2026-11-02,ina_69,Alvear,561.0,level,7.52,90.7,0
@@ -1115,7 +1117,8 @@ date,station_id,station,km,variable,value,percentile,partial
 2026-12-25,ana_77150000,Uruguaiana,651.5,discharge,11076.0489,90.7,0
 2026-12-26,ana_77150000,Uruguaiana,651.5,discharge,10354.8372,89.2,0
 2026-12-27,ana_77150000,Uruguaiana,651.5,discharge,9808.1611,87.9,0
-2026-12-28,ana_77150000,Uruguaiana,651.5,discharge,9003.0795,85.5,0
+2026-12-28,ana_77150000,Uruguaiana,651.5,discharge,8999.3897,85.5,0
+2026-12-29,ana_77150000,Uruguaiana,651.5,discharge,8600.6491,84.2,1
 2026-10-31,ina_74,Monte Caseros,728.1,level,6.08,95.0,0
 2026-11-01,ina_74,Monte Caseros,728.1,level,6.05,94.9,0
 2026-11-02,ina_74,Monte Caseros,728.1,level,5.8,93.7,0
